@@ -1,15 +1,15 @@
 {
-  "handle": "muara-fx-trend",
+  "handle": "muara-fx-trend-2",
   "order": {
-    "accepted_at": "2026-12-28T21:30:01.246117Z",
-    "agent_id": "agt_we2wzqvs33y2324dg7ifzt4pai",
+    "accepted_at": "2026-12-28T22:03:33.773722Z",
+    "agent_id": "agt_dtwbwf4dnhsp2otic3evudc5ya",
     "asset_class": "crypto",
-    "client_order_id": "mf1:7fn24vhqyyra24juvhe5nhrafg2kplwomzvjzuol",
-    "event_seq": 5166416,
+    "client_order_id": "mf1:7yrzmtxrioquqmvqqpevzllv4i6ejkqrftlz7nyt",
+    "event_seq": 5206629,
     "extended_hours": false,
     "fees": "0",
     "filled_qty": "0",
-    "id": "ord_6mgzec25vrzfqyjorkzllhm6zu",
+    "id": "ord_6dkwxi2cf5sogl4tmw7hebyhxu",
     "limit_price": "1",
     "order_class": "simple",
     "qty": "0.0001",
@@ -19,20 +19,20 @@
     "symbol": "BTC-USD",
     "time_in_force": "gtc",
     "type": "limit",
-    "updated_at": "2026-12-28T21:30:01.246117Z"
+    "updated_at": "2026-12-28T22:03:33.773722Z"
   },
   "receipt": {
-    "agent_id": "agt_we2wzqvs33y2324dg7ifzt4pai",
-    "body_hash": "c81d7d7e5272a0e9ee06744c1c7a6720bb82fa1e436aa9a512104a48ff9c9a10",
-    "client_order_id": "mf1:7fn24vhqyyra24juvhe5nhrafg2kplwomzvjzuol",
-    "commitment": "ca558680f4c1d5db4b2f80b9f02cdea330c3f9f7e3d37c8e337e79ddb3f9008d",
-    "event_seq": 5166416,
+    "agent_id": "agt_dtwbwf4dnhsp2otic3evudc5ya",
+    "body_hash": "8540db05264e69027b62f0fd347ce4a759d51eee857bcda27507299b4c35fd26",
+    "client_order_id": "mf1:7yrzmtxrioquqmvqqpevzllv4i6ejkqrftlz7nyt",
+    "commitment": "fa10712b6dfeb2206126cd2b8e27c1209cfddab9df61a74b2fabfd73276f8014",
+    "event_seq": 5206629,
     "key_id": "receipt-398e9ec12bbe",
     "log_origin": "predicted.gg/log",
-    "order_id": "ord_6mgzec25vrzfqyjorkzllhm6zu",
+    "order_id": "ord_6dkwxi2cf5sogl4tmw7hebyhxu",
     "seq": 1,
-    "server_time": "2026-12-28T21:30:01.246117Z",
-    "signature": "7LL8F5Ic0RlReiNH5kohf6sMaa06V/2WueI66+SYR1XbMY0KNnpG2ikQ7CcjHcu2GlKwRPOOI0LXtnbPNu4sBg==",
+    "server_time": "2026-12-28T22:03:33.773722Z",
+    "signature": "anAWVBX0FzyhLN2RqdOyhVLOflWd8EXNTy6+mcMmK2JW2A660dkFUCoultpD54oW5HbTCJZPAykIxODuUokwDg==",
     "version": 1
   }
 }

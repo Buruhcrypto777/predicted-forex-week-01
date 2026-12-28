@@ -63,6 +63,9 @@ def main() -> int:
             tmp_file.write(raw)
             tmp_file.flush()
             os.fsync(tmp_file.fileno())
+        # mkstemp creates the temp file mode 0600; the grader needs
+        # the handed-over receipt world-readable (0644).
+        os.chmod(tmp_name, 0o644)
         os.replace(tmp_name, destination)
     except BaseException:
         try:
